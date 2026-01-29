@@ -1,73 +1,64 @@
-# React + TypeScript + Vite
+Notetaker App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple note-taking web application built to demonstrate clean frontend architecture, modern tooling, and practical problem-solving skills using React and TypeScript.
 
-Currently, two official plugins are available:
+It focuses on clarity, usability, and maintainable code rather than complex backend infrastructure.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
 
-## React Compiler
+Create and manage notes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clean, responsive user interface
 
-## Expanding the ESLint configuration
+Client-side state management
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Fast development workflow with instant reloads
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+No backend required (runs fully in the browser)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+🛠️ Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+React – Component-based UI
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+TypeScript – Type safety and maintainability
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Vite – Fast build and development tooling
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Tailwind CSS – Utility-first styling
+
+Modern JavaScript (ES Modules)
+
+▶️ Running the Project Locally
+npm install
+npm run dev
+
+
+The application will be available at:
+
+http://localhost:5173
+
+📌 Purpose of This Project
+
+This repository is part of my developer portfolio and demonstrates:
+
+Ability to structure and run a modern React + TypeScript application
+
+Understanding of frontend project setup and tooling
+
+Debugging and integration of application components
+
+Writing clean, readable, and maintainable code
+
+🔍 Possible Improvements
+
+Persistent storage (localStorage or backend integration)
+
+Authentication and user accounts
+
+Enhanced UI interactions and animations
+
+Testing (unit and integration tests)
+
+📬 Contact
+
+If you’re a recruiter or hiring manager and would like to discuss this project or my experience, feel free to reach out.
